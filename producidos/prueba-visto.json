@@ -1,0 +1,20 @@
+{
+  "ep": "visto",
+  "canal": "pausplay",
+  "slug": "prueba-visto",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI DEJAS EN VISTO|te salen palomitas",
+  "keys": "visto,palomitas,azules",
+  "portada": "SI DEJAS|EN VISTO|te salen palomitas",
+  "titulo": "prueba",
+  "prueba": true,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@441dc85551c37ea309e3d78664d87c9bc9ad6a36/videos/pausplay/prueba-visto.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@441dc85551c37ea309e3d78664d87c9bc9ad6a36/videos/pausplay/prueba-visto.png",
+  "duracion": 26.679002,
+  "producido": "2026-12-21T01:51:14Z",
+  "run": "50707510952"
+}
