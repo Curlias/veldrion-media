@@ -1,0 +1,30 @@
+{
+  "ep": "quejas",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "roblox",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI TE QUEJAS|te cae nieve",
+  "keys": "quejas,nieve,sol,avalancha",
+  "portada": "SI TE QUEJAS|te cae|nieve",
+  "titulo": "SI TE QUEJAS, te cae nieve nada más a ti ❄️ #shorts",
+  "descripcion": "En este pueblo, si te quejas, te cae nieve solo a ti. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #navidad",
+  "formato": "pueblo-regla",
+  "premisa": "si te quejas te cae nieve",
+  "slug": "pausplay-quejas",
+  "publicar_en": "2026-12-21T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@1006dac534982410548dcfcf1fa0cef6311e3bca/videos/pausplay/pausplay-quejas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@1006dac534982410548dcfcf1fa0cef6311e3bca/videos/pausplay/pausplay-quejas.png",
+  "duracion": 31.649002,
+  "producido": "2026-12-21T02:44:01Z",
+  "run": "50708716237"
+}
