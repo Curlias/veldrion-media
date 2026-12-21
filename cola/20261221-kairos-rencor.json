@@ -1,0 +1,24 @@
+{
+ "ep": "rencor",
+ "canal": "kairos",
+ "motor": "3d",
+ "estilo": "toon",
+ "res_pct": 50,
+ "samples": 6,
+ "hook": "SI GUARDAS RENCOR|cargas una piedra",
+ "keys": "rencor,piedra,hermana,perdóname,abrazaron",
+ "portada": "10 AÑOS|sin hablarle|a su hermana",
+ "titulo": "DIEZ AÑOS sin hablarle a su hermana… y en Nochebuena tocó su puerta 🙏 #shorts",
+ "descripcion": "historia de fe, perdón, hermanas, Nochebuena, reconciliación, familia",
+ "hashtags": "#shorts #fe #navidad",
+ "formato": "pueblo-regla-fe",
+ "premisa": "rencor como piedra en la espalda; hermanas que se perdonan en Nochebuena",
+ "slug": "kairos-rencor",
+ "publicar_en": "2026-12-21T18:00:00-06:00",
+ "redes": [
+  "youtube",
+  "facebook",
+  "tiktok"
+ ],
+ "intento": 1
+}

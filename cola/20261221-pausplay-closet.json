@@ -1,0 +1,23 @@
+{
+ "ep": "closet",
+ "canal": "pausplay",
+ "motor": "2d",
+ "musica": "terror",
+ "sting": "4+3.6,5",
+ "hook": "MI CLÓSET|amanece abierto",
+ "keys": "clóset,abierto,video,firulais,patio",
+ "portada": "MI CLÓSET|amanecía|abierto",
+ "titulo": "MI CLÓSET amanecía abierto… así que lo grabé 📱 #shorts",
+ "descripcion": "Historia corta de suspenso animada. Ficción original de PausPlay.",
+ "hashtags": "#shorts #terror #historiasdeterror",
+ "formato": "terror-2d",
+ "premisa": "clóset que amanece abierto y video nocturno",
+ "slug": "pausplay-closet",
+ "publicar_en": "2026-12-21T21:00:00-06:00",
+ "redes": [
+  "youtube",
+  "facebook",
+  "tiktok"
+ ],
+ "intento": 1
+}
