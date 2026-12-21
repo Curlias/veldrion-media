@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f559c8f03c819acd99978b853524d7e77cc3c8f2/videos/pausplay/pausplay-abrazo.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f559c8f03c819acd99978b853524d7e77cc3c8f2/videos/pausplay/pausplay-abrazo.png",
+  "duracion": 27.840000,
+  "producido": "2026-12-21T12:53:38Z",
+  "run": "50799183695"
 }
