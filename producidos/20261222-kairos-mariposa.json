@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@bf0237fd99184615f032fe55b4da103d18b6851f/videos/kairos/kairos-mariposa.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@bf0237fd99184615f032fe55b4da103d18b6851f/videos/kairos/kairos-mariposa.png",
+  "duracion": 40.541995,
+  "producido": "2026-12-21T12:44:58Z",
+  "run": "50799177145"
 }
