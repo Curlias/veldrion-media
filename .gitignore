@@ -1,0 +1,4 @@
+build/
+listos/
+__pycache__/
+.DS_Store

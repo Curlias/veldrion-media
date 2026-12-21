@@ -1,0 +1,23 @@
+name: cola
+# Cada spec nueva en cola/ lanza su propio pipeline (video.yml).
+on:
+  push:
+    branches: [main]
+    paths: ["cola/*.json"]
+  schedule: [{cron: "17 */6 * * *"}]
+  workflow_dispatch:
+permissions: {actions: write, contents: read}
+jobs:
+  despachar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          for f in cola/*.json; do
+            n=$(basename "$f"); [ "$n" = EJEMPLO.json ] && continue
+            # no relanzar si ya hay un pipeline en curso para esta spec
+            if gh run list -w video.yml -s in_progress --json displayTitle -q '.[].displayTitle' | grep -qx "$n"; then continue; fi
+            if gh run list -w video.yml -s queued --json displayTitle -q '.[].displayTitle' | grep -qx "$n"; then continue; fi
+            gh workflow run video.yml -f spec="$n"; echo "lanzado $n"
+          done

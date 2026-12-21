@@ -1,0 +1,126 @@
+name: video
+run-name: ${{ inputs.spec }}
+on:
+  workflow_dispatch:
+    inputs:
+      spec: {description: "archivo en cola/", required: true}
+concurrency: {group: "video-${{ inputs.spec }}", cancel-in-progress: false}
+permissions: {contents: write}
+env:
+  SPEC: cola/${{ inputs.spec }}
+  FONT: ${{ github.workspace }}/fonts/Nunito.ttf
+  FONT_SERIF: /usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf
+  FONT_MONO: /usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      ep: ${{ steps.s.outputs.ep }}
+      segs: ${{ steps.s.outputs.segs }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg jq > /dev/null && pip install -q edge-tts
+      - id: s
+        working-directory: motor
+        run: |
+          ep=$(jq -r .ep ../$SPEC); canal=$(jq -r .canal ../$SPEC); motor=$(jq -r '.motor // "3d"' ../$SPEC)
+          if [ "$canal" = kairos ]; then python voz.py $ep es-MX-DaliaNeural; else python voz.py $ep; fi
+          if [ "$motor" = 2d ]; then segs='["todo"]'; else segs=$(jq -c '[range(length)]' ../build/$ep/tiempos.json); fi
+          echo "ep=$ep" >> $GITHUB_OUTPUT; echo "segs=$segs" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: {name: voz, path: "build/${{ steps.s.outputs.ep }}/", retention-days: 2}
+
+  render:
+    needs: voz
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: true
+      max-parallel: 12
+      matrix: {seg: "${{ fromJSON(needs.voz.outputs.segs) }}"}
+    env:
+      EP: ${{ needs.voz.outputs.ep }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: voz, path: "build/${{ needs.voz.outputs.ep }}/"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq jq xvfb libegl1 libgl1-mesa-dri libxi6 libxkbcommon0 libsm6 fonts-dejavu-core > /dev/null
+          pip install -q numpy pillow
+          mkdir -p fonts && curl -sL -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - if: matrix.seg != 'todo'
+        uses: actions/cache@v4
+        with: {path: ~/blender, key: blender-5.2.3}
+      - name: render
+        working-directory: motor
+        run: |
+          W=../build/$EP
+          if [ "${{ matrix.seg }}" = todo ]; then python $EP.py > $W/render-todo.log 2>&1 || { tail -40 $W/render-todo.log; exit 1; }; exit 0; fi
+          [ -x ~/blender/blender ] || { mkdir -p ~/blender && curl -sL https://download.blender.org/release/Blender5.2/blender-5.2.3-linux-x64.tar.xz | tar xJ -C ~/blender --strip-components=1; }
+          export ESTILO=$(jq -r '.estilo // "toon"' ../$SPEC) RES_PCT=$(jq -r '.res_pct // 50' ../$SPEC) SAMPLES=$(jq -r '.samples // 6' ../$SPEC) SEGS=${{ matrix.seg }}
+          T0=$(date +%s)
+          xvfb-run -a ~/blender/blender -b --factory-startup --python-exit-code 1 -P $EP.py -- $W anim > $W/render-${{ matrix.seg }}.log 2>&1 || { tail -40 $W/render-${{ matrix.seg }}.log; exit 1; }
+          echo "segmento ${{ matrix.seg }}: $(( $(date +%s) - T0 )) s, $(ls $W/f*/ | wc -l) cuadros" >> $GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with: {name: "cuadros-${{ matrix.seg }}", path: "build/${{ needs.voz.outputs.ep }}/f*/", retention-days: 2}
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with: {name: "log-${{ matrix.seg }}", path: "build/${{ needs.voz.outputs.ep }}/render-*.log", retention-days: 7}
+
+  montar:
+    needs: [voz, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      EP: ${{ needs.voz.outputs.ep }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: voz, path: "build/${{ needs.voz.outputs.ep }}/"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "cuadros-*", merge-multiple: true, path: "build/${{ needs.voz.outputs.ep }}/"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg jq > /dev/null && pip install -q numpy pillow
+          mkdir -p fonts && curl -sL -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - name: montar
+        working-directory: motor
+        run: |
+          j() { jq -r "$1 // empty" ../$SPEC; }
+          canal=$(j .canal); slug=$(j .slug)
+          export KEYS="$(j .keys)" HOOK="$(j .hook)" MUSICA="$(j .musica)" STING="$(j .sting)" MUDO="$(j .mudo)"
+          if [ "$canal" = kairos ]; then python montar.py $EP $slug kairos; else python montar.py $EP $slug; fi
+          [ -n "$(j .portada)" ] && python portada.py $EP $slug "$(j .portada)" || true
+      - name: publicar en CDN y registrar
+        run: |
+          j() { jq -r "$1 // empty" $SPEC; }
+          canal=$(j .canal); slug=$(j .slug); n=$(basename $SPEC)
+          mkdir -p videos/$canal producidos
+          cp listos/$slug-web.mp4 videos/$canal/$slug.mp4
+          [ -f build/$EP/portada.png ] && cp build/$EP/portada.png videos/$canal/$slug.png || cp build/$EP/hook.png videos/$canal/$slug.png
+          git config user.name veldrion-media; git config user.email ops@veldrion.com
+          git add videos/$canal/; git commit -qm "video: $slug"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*4)); done
+          sha=$(git rev-parse HEAD); base="https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@$sha/videos/$canal"
+          dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 listos/$slug-web.mp4)
+          jq --arg u "$base/$slug.mp4" --arg p "$base/$slug.png" --arg d "$dur" --arg t "$(date -u +%FT%TZ)" --arg r "${{ github.run_id }}" \
+            '. + {estado:"listo", video_url:$u, portada_url:$p, duracion:($d|tonumber), producido:$t, run:$r}' $SPEC > producidos/$n
+          git rm -q $SPEC; git add producidos/$n; git commit -qm "producido: $n"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*4)); done
+
+  fallo:
+    needs: [voz, render, montar]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: {pattern: "log-*", merge-multiple: true, path: logs/}
+      - run: |
+          n=$(basename $SPEC); mkdir -p fallidos
+          { echo "run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; cat $SPEC; echo; for f in logs/*.log; do [ -f "$f" ] && { echo "== $f"; tail -40 "$f"; }; done; } > fallidos/${n%.json}.txt
+          git config user.name veldrion-media; git config user.email ops@veldrion.com
+          [ -f $SPEC ] && git rm -q $SPEC; git add fallidos/; git commit -qm "fallido: $n"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*4)); done
