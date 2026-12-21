@@ -1,0 +1,24 @@
+{
+  "ep": "botones",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "EL FRASCO|de mi abuela",
+  "keys": "frasco,botones,diciembre,dios,navidad,amén",
+  "portada": "EL FRASCO|de botones|de mi abuela",
+  "titulo": "UN FRASCO de botones: lo que mi abuela guardaba cada diciembre 🙏 #shorts",
+  "descripcion": "historia de fe, abuela, mamá, Navidad sin regalos, gratitud, familia",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "abuelita-sabia",
+  "premisa": "abuela guarda un botón por cada diciembre difícil; Navidad sin regalos",
+  "slug": "kairos-botones",
+  "publicar_en": "2026-12-22T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

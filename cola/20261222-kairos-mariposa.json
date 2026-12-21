@@ -1,0 +1,24 @@
+{
+  "ep": "mariposa",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "CUANDO UNA MAMÁ REZA|llega una mariposa",
+  "keys": "reza,mariposa,toño,hombro,amá,amén",
+  "portada": "SU MAMÁ|rezaba|por él",
+  "titulo": "SU MAMÁ rezaba por él… y una mariposa blanca lo encontró 🦋 #shorts",
+  "descripcion": "historia de fe, mamá, hijo lejos, oración, Navidad, mariposa blanca",
+  "hashtags": "#shorts #fe #navidad",
+  "formato": "pueblo-regla-fe",
+  "premisa": "la oración de una mamá se vuelve mariposa blanca que llega al hijo lejos",
+  "slug": "kairos-mariposa",
+  "publicar_en": "2026-12-22T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

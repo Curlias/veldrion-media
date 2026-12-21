@@ -1,0 +1,21 @@
+{
+  "ep": "chocolate",
+  "canal": "pausplay",
+  "motor": "2d",
+  "hook": "EL CHOCOLATE|era dinero",
+  "keys": "cacao,dinero,tomate,guajolote,espuma,falso",
+  "portada": "EL CHOCOLATE|era|dinero",
+  "titulo": "EL CHOCOLATE era dinero en México… y hasta lo falsificaban 🍫 #shorts",
+  "descripcion": "Historia animada: el cacao como moneda en el México antiguo. Animación original de PausPlay.",
+  "hashtags": "#shorts #historia #mexico",
+  "formato": "historia-mexico-2d",
+  "premisa": "el cacao como moneda en el México antiguo y el cacao falso",
+  "slug": "pausplay-chocolate",
+  "publicar_en": "2026-12-22T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

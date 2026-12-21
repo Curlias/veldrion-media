@@ -1,0 +1,24 @@
+{
+  "ep": "abrazo",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "plastilina",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI ABRAZAS|se te prenden foquitos",
+  "keys": "abrazo,foquitos,chuy,luz,brilló",
+  "portada": "SI ABRAZAS|te prenden|foquitos",
+  "titulo": "SI ABRAZAS a alguien, se te prenden foquitos de Navidad 🎄 #shorts",
+  "descripcion": "En este pueblo, si das un abrazo, se te prenden foquitos de Navidad. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #animacion",
+  "formato": "pueblo-regla",
+  "premisa": "si abrazas se te prenden foquitos navideños; el abuelo gruñón ilumina la plaza",
+  "slug": "pausplay-abrazo",
+  "publicar_en": "2026-12-22T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
