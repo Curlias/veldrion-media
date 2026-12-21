@@ -17,5 +17,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@75ab642852061123bf171f5afe376a372c7125c5/videos/pausplay/pausplay-chocolate.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@75ab642852061123bf171f5afe376a372c7125c5/videos/pausplay/pausplay-chocolate.png",
+  "duracion": 31.601995,
+  "producido": "2026-12-21T12:24:00Z",
+  "run": "50799189888"
 }
