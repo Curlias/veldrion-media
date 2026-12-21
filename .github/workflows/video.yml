@@ -87,6 +87,7 @@ jobs:
       - name: montar
         working-directory: motor
         run: |
+          mkdir -p ../listos
           j() { jq -r "$1 // empty" ../$SPEC; }
           canal=$(j .canal); slug=$(j .slug)
           export KEYS="$(j .keys)" HOOK="$(j .hook)" MUSICA="$(j .musica)" STING="$(j .sting)" MUDO="$(j .mudo)"
