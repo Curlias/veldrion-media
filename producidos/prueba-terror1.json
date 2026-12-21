@@ -1,0 +1,16 @@
+{
+  "ep": "terror1",
+  "canal": "pausplay",
+  "slug": "prueba-terror1",
+  "motor": "2d",
+  "musica": "terror",
+  "hook": "A LAS 3 AM|tu mamá te llama",
+  "titulo": "prueba",
+  "prueba": true,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f947369ba1bcc3d66cdca446ac08c208cfeeb291/videos/pausplay/prueba-terror1.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f947369ba1bcc3d66cdca446ac08c208cfeeb291/videos/pausplay/prueba-terror1.png",
+  "duracion": 19.876009,
+  "producido": "2026-12-21T01:22:09Z",
+  "run": "50706256395"
+}
