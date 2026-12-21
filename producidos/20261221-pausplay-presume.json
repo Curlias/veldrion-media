@@ -1,0 +1,30 @@
+{
+  "ep": "presume",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI PRESUMES|se te infla la cabeza",
+  "keys": "presumes,cabeza,globo,tenis,pum",
+  "portada": "SI PRESUMES|se te infla|la cabeza",
+  "titulo": "SI PRESUMES, la cabeza se te infla como globo 🎈 #shorts",
+  "descripcion": "En este pueblo, si presumes algo, la cabeza se te infla como globo. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #animacion",
+  "formato": "pueblo-regla",
+  "premisa": "si presumes se te infla la cabeza",
+  "slug": "pausplay-presume",
+  "publicar_en": "2026-12-21T12:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@8734e45c428d756306238d4ea6ffd9f1db264026/videos/pausplay/pausplay-presume.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@8734e45c428d756306238d4ea6ffd9f1db264026/videos/pausplay/pausplay-presume.png",
+  "duracion": 26.679002,
+  "producido": "2026-12-21T02:43:41Z",
+  "run": "50708712289"
+}
