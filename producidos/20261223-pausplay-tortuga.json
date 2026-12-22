@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@ff849f9eccae761ec5fb0624d2a59b9304acbc6d/videos/pausplay/pausplay-tortuga.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@ff849f9eccae761ec5fb0624d2a59b9304acbc6d/videos/pausplay/pausplay-tortuga.png",
+  "duracion": 24.000000,
+  "producido": "2026-12-22T13:08:39Z",
+  "run": "51060327348"
 }
