@@ -17,5 +17,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@13a6626e04c38f0922da10558417bb4bbcf2de75/videos/pausplay/pausplay-abuelocel.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@13a6626e04c38f0922da10558417bb4bbcf2de75/videos/pausplay/pausplay-abuelocel.png",
+  "duracion": 33.436009,
+  "producido": "2026-12-22T12:49:01Z",
+  "run": "51060317374"
 }
