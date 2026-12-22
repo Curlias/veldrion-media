@@ -1,0 +1,21 @@
+{
+  "ep": "abuelocel",
+  "canal": "pausplay",
+  "motor": "2d",
+  "hook": "LE REGALAMOS|un celular",
+  "keys": "celular,frente,audios,rosa,mensaje,quiero",
+  "portada": "MI ABUELO|y su|celular nuevo",
+  "titulo": "MI ABUELO estrenó celular… y nadie estaba listo 📱 #shorts",
+  "descripcion": "Muñecos de palitos: lo que pasa cuando el abuelo estrena celular. Animación original de PausPlay.",
+  "hashtags": "#shorts #humor #abuelos",
+  "formato": "palitos-2d",
+  "premisa": "abuelo estrena celular: videollamadas de frente, audios largos, buenos días a las 5 am",
+  "slug": "pausplay-abuelocel",
+  "publicar_en": "2026-12-23T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

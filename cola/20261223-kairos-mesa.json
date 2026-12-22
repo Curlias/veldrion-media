@@ -1,0 +1,24 @@
+{
+  "ep": "mesa",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "plastilina",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI INVITAS|a tu mesa",
+  "keys": "mesa,invitas,crece,pozole,amén",
+  "portada": "SI INVITAS|a tu mesa|crece",
+  "titulo": "SI INVITAS a alguien a tu mesa, la mesa crece 🙏 #shorts",
+  "descripcion": "historia de fe, Navidad, compartir la cena, vecinos, Nochebuena, familia",
+  "hashtags": "#shorts #fe #navidad",
+  "formato": "pueblo-regla-fe",
+  "premisa": "cada vez que invitas a alguien a tu mesa, la mesa crece; doña Chela invita a su vecino solo",
+  "slug": "kairos-mesa",
+  "publicar_en": "2026-12-23T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

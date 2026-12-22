@@ -1,0 +1,24 @@
+{
+  "ep": "tortuga",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "roblox",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI LLEGAS|tarde",
+  "keys": "tarde,caparazón,tortuga,puerta,temprano",
+  "portada": "SI LLEGAS|tarde|te sale caparazón",
+  "titulo": "SI LLEGAS tarde, te sale un caparazón de tortuga 🐢 #shorts",
+  "descripcion": "En este pueblo, si llegas tarde, te sale un caparazón de tortuga. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #animacion",
+  "formato": "pueblo-regla",
+  "premisa": "si llegas tarde te sale un caparazón de tortuga",
+  "slug": "pausplay-tortuga",
+  "publicar_en": "2026-12-23T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

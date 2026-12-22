@@ -1,0 +1,24 @@
+{
+  "ep": "corcholatas",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "TRABAJÓ EN NOCHEBUENA|y volvió a oscuras",
+  "keys": "nochebuena,regalo,corcholatas,nota,amén",
+  "portada": "TRABAJÓ|en Nochebuena|y esto encontró",
+  "titulo": "TRABAJÓ EN Nochebuena… y sus hijos le dejaron esto 🙏 #shorts",
+  "descripcion": "historia de fe, mamá trabajadora, hijos, Nochebuena, nacimiento, gratitud",
+  "hashtags": "#shorts #fe #mamá",
+  "formato": "milagro-navideño",
+  "premisa": "mamá trabaja en Nochebuena y sus hijos le hacen un nacimiento de corcholatas con una nota",
+  "slug": "kairos-corcholatas",
+  "publicar_en": "2026-12-23T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

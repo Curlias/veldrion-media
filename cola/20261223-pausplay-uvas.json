@@ -1,0 +1,24 @@
+{
+  "ep": "uvas",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI TE COMES|las uvas antes",
+  "keys": "uvas,morado,arrugado,pasa,ponche",
+  "portada": "SI TE COMES|las uvas|antes de tiempo",
+  "titulo": "SI TE COMES las uvas antes de Año Nuevo, te vuelves pasita 🍇 #shorts",
+  "descripcion": "En este pueblo, si te comes las uvas antes de Año Nuevo, te arrugas como pasita. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #añonuevo",
+  "formato": "pueblo-regla",
+  "premisa": "si te comes las uvas antes de Año Nuevo te arrugas como pasita",
+  "slug": "pausplay-uvas",
+  "publicar_en": "2026-12-23T12:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
