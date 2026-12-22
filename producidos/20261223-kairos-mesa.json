@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@b570b514c3d555a089e60eeefdc720bdb8e6f4cb/videos/kairos/kairos-mesa.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@b570b514c3d555a089e60eeefdc720bdb8e6f4cb/videos/kairos/kairos-mesa.png",
+  "duracion": 41.366667,
+  "producido": "2026-12-22T13:19:37Z",
+  "run": "51060307669"
 }
