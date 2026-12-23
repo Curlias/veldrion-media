@@ -19,5 +19,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@152dbb4948c21314c030d3a397ca41da3e063e31/videos/pausplay/pausplay-trece.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@152dbb4948c21314c030d3a397ca41da3e063e31/videos/pausplay/pausplay-trece.png",
+  "duracion": 29.675011,
+  "producido": "2026-12-23T12:51:20Z",
+  "run": "51333059475"
 }
