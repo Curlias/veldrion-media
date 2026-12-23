@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@26cbe637b1b500819b6eca45986ccae594138cd0/videos/kairos/kairos-serenata.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@26cbe637b1b500819b6eca45986ccae594138cd0/videos/kairos/kairos-serenata.png",
+  "duracion": 39.983991,
+  "producido": "2026-12-23T13:07:53Z",
+  "run": "51333029656"
 }
