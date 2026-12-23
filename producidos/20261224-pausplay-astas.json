@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@ffb1f7af810008f266276739af100eac58b97937/videos/pausplay/pausplay-astas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@ffb1f7af810008f266276739af100eac58b97937/videos/pausplay/pausplay-astas.png",
+  "duracion": 24.868005,
+  "producido": "2026-12-23T12:57:16Z",
+  "run": "51333038760"
 }
