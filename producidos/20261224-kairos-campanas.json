@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@cd167ab0f696e3264761cf26c1a482666b16fcff/videos/kairos/kairos-campanas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@cd167ab0f696e3264761cf26c1a482666b16fcff/videos/kairos/kairos-campanas.png",
+  "duracion": 38.150000,
+  "producido": "2026-12-23T12:58:02Z",
+  "run": "51333020622"
 }
