@@ -1,0 +1,23 @@
+{
+  "ep": "trece",
+  "canal": "pausplay",
+  "motor": "2d",
+  "musica": "terror",
+  "sting": "0+4.1,3+4.5,4+2.3",
+  "hook": "TRECE REGALOS|y somos doce",
+  "keys": "trece,regalos,moño,foto,silla,vuelvo",
+  "portada": "TRECE|regalos|y somos doce",
+  "titulo": "TRECE REGALOS bajo el árbol… pero en mi casa somos doce 😨 #shorts",
+  "descripcion": "Historia corta de suspenso animada. Ficción original de PausPlay.",
+  "hashtags": "#shorts #terror #historiasdeterror",
+  "formato": "terror-2d",
+  "premisa": "un regalo de más sin nombre bajo el árbol; adentro una foto de la cena con un invitado que nadie vio",
+  "slug": "pausplay-trece",
+  "publicar_en": "2026-12-24T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

@@ -1,0 +1,24 @@
+{
+  "ep": "reciclado",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI REGALAS|lo que te regalaron",
+  "keys": "regalo,frente,etiqueta,chayo,taza,memo",
+  "portada": "SI REGALAS|lo que te|regalaron",
+  "titulo": "SI REGALAS lo que te regalaron, te sale en la frente 🎁 #shorts",
+  "descripcion": "En este pueblo, si regalas algo que te regalaron, te sale en la frente de quién era. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #navidad",
+  "formato": "pueblo-regla",
+  "premisa": "si regalas algo que te regalaron (regalo reciclado), te sale en la frente una etiqueta de quién era",
+  "slug": "pausplay-reciclado",
+  "publicar_en": "2026-12-24T12:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

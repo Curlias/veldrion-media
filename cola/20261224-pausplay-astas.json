@@ -1,0 +1,24 @@
+{
+  "ep": "astas",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "plastilina",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "NO COMPARTIÓ|el último buñuelo",
+  "keys": "compartes,buñuelo,mío,cuernos,reno,esferas",
+  "portada": "NO COMPARTIÓ|y le salieron|cuernos",
+  "titulo": "NO COMPARTIÓ el último buñuelo… y le salieron cuernos de reno 🦌 #shorts",
+  "descripcion": "En este pueblo, si no compartes, te salen cuernos de reno. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #navidad",
+  "formato": "pueblo-regla",
+  "premisa": "si no compartes te salen cuernos de reno; terminan colgándole las esferas como arbolito",
+  "slug": "pausplay-astas",
+  "publicar_en": "2026-12-24T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

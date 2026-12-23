@@ -1,0 +1,24 @@
+{
+  "ep": "serenata",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SOLA EN NOCHEBUENA|en el hospital",
+  "keys": "hospital,sola,gelatina,dios,velas,amén",
+  "portada": "SOLA|en Nochebuena|en el hospital",
+  "titulo": "SOLA EN Nochebuena en el hospital… hasta que se asomó a la ventana 🙏 #shorts",
+  "descripcion": "historia de fe, Nochebuena, hospital, mamá, familia, velas, oración, no estás sola",
+  "hashtags": "#shorts #fe #milagros",
+  "formato": "fe-hospital",
+  "premisa": "señora internada en Nochebuena pide no sentirse sola; su familia y el barrio le cantan con velas desde el estacionamiento",
+  "slug": "kairos-serenata",
+  "publicar_en": "2026-12-24T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

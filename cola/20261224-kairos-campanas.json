@@ -1,0 +1,24 @@
+{
+  "ep": "campanas",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "CADA GRACIAS|suena una campanita",
+  "keys": "gracias,campanita,barrer,iglesia,campanas,amén",
+  "portada": "CADA GRACIAS|suena una|campanita",
+  "titulo": "CADA GRACIAS hace sonar una campanita… y la suya nunca sonaba 🔔 #shorts",
+  "descripcion": "historia de fe, gratitud, Nochebuena, iglesia, abuelita, dar las gracias, pueblo",
+  "hashtags": "#shorts #fe #navidad",
+  "formato": "pueblo-regla-fe",
+  "premisa": "en el pueblo cada gracias hace sonar una campanita; doña Chuy, que barre el atrio, nunca había escuchado la suya",
+  "slug": "kairos-campanas",
+  "publicar_en": "2026-12-24T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
