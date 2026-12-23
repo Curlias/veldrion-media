@@ -24,6 +24,8 @@ jobs:
       - run: sudo apt-get install -y -qq ffmpeg jq > /dev/null && pip install -q edge-tts
       - id: s
         working-directory: motor
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           ep=$(jq -r .ep ../$SPEC); canal=$(jq -r .canal ../$SPEC); motor=$(jq -r '.motor // "3d"' ../$SPEC)
           if [ "$canal" = kairos ]; then python voz.py $ep es-MX-DaliaNeural; else python voz.py $ep; fi
