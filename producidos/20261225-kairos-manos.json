@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@9d2fde2c37ac24a8f6bcbba49c142fc84a0ba2b6/videos/kairos/kairos-manos.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@9d2fde2c37ac24a8f6bcbba49c142fc84a0ba2b6/videos/kairos/kairos-manos.png",
+  "duracion": 45.566667,
+  "producido": "2026-12-24T13:18:13Z",
+  "run": "51585421970"
 }
