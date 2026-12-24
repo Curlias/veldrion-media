@@ -17,5 +17,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@293de7c503a47546b113cc2b22b8fc9ae0f3f07a/videos/pausplay/pausplay-nochebuena.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@293de7c503a47546b113cc2b22b8fc9ae0f3f07a/videos/pausplay/pausplay-nochebuena.png",
+  "duracion": 43.433333,
+  "producido": "2026-12-24T12:44:45Z",
+  "run": "51585444900"
 }
