@@ -1,0 +1,21 @@
+{
+  "ep": "nochebuena",
+  "canal": "pausplay",
+  "motor": "2d",
+  "hook": "LA NOCHEBUENA|es mexicana",
+  "keys": "nochebuena,cuetlaxóchitl,taxco,poinsett,hojas,flor",
+  "portada": "LA NOCHEBUENA|es|mexicana",
+  "titulo": "LA NOCHEBUENA es mexicana… y el mundo le cambió el nombre 🌺 #shorts",
+  "descripcion": "Historia animada: la flor de Nochebuena (cuetlaxóchitl), de los mexicas a Taxco y a todo el mundo. Animación original de PausPlay.",
+  "hashtags": "#shorts #historia #mexico",
+  "formato": "historia-mexico-2d",
+  "premisa": "origen mexicano de la flor de Nochebuena (cuetlaxóchitl) y por qué en el mundo se llama poinsettia",
+  "slug": "pausplay-nochebuena",
+  "publicar_en": "2026-12-25T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

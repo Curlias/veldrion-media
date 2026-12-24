@@ -1,0 +1,24 @@
+{
+  "ep": "cadenas",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "roblox",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI MANDAS|cadenas",
+  "keys": "cadenas,whatsapp,lupe,reenvía,momia,mamá",
+  "portada": "SI MANDAS|CADENAS|te enredas",
+  "titulo": "SI MANDAS cadenas por WhatsApp, te enredas en una 📱 #shorts",
+  "descripcion": "En este pueblo, si mandas cadenas por WhatsApp, te enredas en una cadena de papel. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #whatsapp",
+  "formato": "pueblo-regla",
+  "premisa": "si mandas cadenas por WhatsApp te enredas en una cadena de papel de colores hasta quedar como momia",
+  "slug": "pausplay-cadenas",
+  "publicar_en": "2026-12-25T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

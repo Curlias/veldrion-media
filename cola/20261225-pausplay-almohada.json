@@ -1,0 +1,24 @@
+{
+  "ep": "almohada",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI TE HACES|el dormido",
+  "keys": "almohada,dormido,trastes,beto,abuela,funda",
+  "portada": "SI TE HACES|EL DORMIDO|te vuelves almohada",
+  "titulo": "SI TE HACES el dormido para no lavar trastes, te vuelves almohada 😴 #shorts",
+  "descripcion": "En este pueblo, si te haces el dormido para no lavar los trastes, te vuelves almohada. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #navidad",
+  "formato": "pueblo-regla",
+  "premisa": "si te haces el dormido para no lavar los trastes te vuelves almohada; la abuela, que sí estaba cansada, no",
+  "slug": "pausplay-almohada",
+  "publicar_en": "2026-12-25T12:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

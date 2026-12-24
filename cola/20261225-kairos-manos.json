@@ -1,0 +1,24 @@
+{
+  "ep": "manos",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "LAS MANOS|de una mamá brillan",
+  "keys": "manos,brillan,mamá,lety,valeria,muñeca,amén",
+  "portada": "LAS MANOS|de una mamá|brillan",
+  "titulo": "LAS MANOS de una mamá brillan cuando nadie la ve ✨ #shorts",
+  "descripcion": "historia de fe, mamá, hija, Navidad, sacrificio, manos de mamá, bendición",
+  "hashtags": "#shorts #fe #mama",
+  "formato": "pueblo-regla-fe",
+  "premisa": "las manos de una mamá brillan cuando hace algo por sus hijos sin que la vean; doña Lety cose una muñeca de retazos a medianoche",
+  "slug": "kairos-manos",
+  "publicar_en": "2026-12-25T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

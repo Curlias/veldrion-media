@@ -1,0 +1,24 @@
+{
+  "ep": "estrella",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "plastilina",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SIN ESTRELLA|desde que se fue mi abuelo",
+  "keys": "estrella,abuelo,abuela,árbol,hermanita,cartón,amén",
+  "portada": "SIN ESTRELLA|desde que se fue|mi abuelo",
+  "titulo": "SIN ESTRELLA quedó el árbol de mi abuela… hasta esta Navidad ⭐ #shorts",
+  "descripcion": "historia de fe, abuela, abuelo, duelo, Navidad, familia, nieta, esperanza",
+  "hashtags": "#shorts #fe #navidad",
+  "formato": "abuelita-sabia",
+  "premisa": "la abuela deja el árbol sin estrella desde que murió el abuelo; la nieta hace una de cartón y la abuela la carga para ponerla",
+  "slug": "kairos-estrella",
+  "publicar_en": "2026-12-25T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
