@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@2dc14dadbeaf4b47af65685aee78324486e6e002/videos/pausplay/pausplay-cadenas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@2dc14dadbeaf4b47af65685aee78324486e6e002/videos/pausplay/pausplay-cadenas.png",
+  "duracion": 28.582993,
+  "producido": "2026-12-24T13:01:19Z",
+  "run": "51585437164"
 }
