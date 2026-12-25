@@ -21,5 +21,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@83cd729bf06d045037c08a026fd87005f16cff35/videos/pausplay/pausplay-espejo.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@83cd729bf06d045037c08a026fd87005f16cff35/videos/pausplay/pausplay-espejo.png",
+  "duracion": 27.608005,
+  "producido": "2026-12-25T12:55:15Z",
+  "run": "51785081065"
 }
