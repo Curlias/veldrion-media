@@ -1,0 +1,25 @@
+{
+  "ep": "espejo2",
+  "canal": "pausplay",
+  "motor": "2d",
+  "musica": "terror",
+  "sting": "1+2.5,3+4.5,5+3.6",
+  "serie": "espejo",
+  "parte": 2,
+  "hook": "PARTE 2|lo que señaló mi reflejo",
+  "keys": "espejo,reflejo,calentador,abuela,abuelo,bigote",
+  "portada": "PARTE 2|lo que señaló|mi reflejo",
+  "titulo": "MI REFLEJO señaló el cuarto de mi hermana… PARTE 2 😱 #shorts",
+  "descripcion": "Parte 2. Historia corta de suspenso animada. Ficción original de PausPlay.",
+  "hashtags": "#shorts #terror #historiasdeterror",
+  "formato": "terror-2d-serie",
+  "premisa": "el reflejo avisa de un calentador junto a la cortina; la abuela revela que el espejo era del abuelo, idéntico al niño",
+  "slug": "pausplay-espejo2",
+  "publicar_en": "2026-12-27T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

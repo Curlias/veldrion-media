@@ -1,0 +1,26 @@
+{
+  "ep": "vale",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "serie": "vale",
+  "parte": 1,
+  "hook": "UN VALE|por un día con su mamá",
+  "keys": "vale,mamá,hijo,turno,fábrica,oración,concedido",
+  "portada": "UN VALE|por un día|con su mamá",
+  "titulo": "UN VALE por un día con su mamá… y alguien lo selló 🙏 PARTE 1 #shorts",
+  "descripcion": "Parte 1. Historia de fe, mamá, hijo, trabajo, oración, Navidad, familia.",
+  "hashtags": "#shorts #fe #mamá",
+  "formato": "historia-fe-serie",
+  "premisa": "mamá de doble turno recibe de su hijo un vale por un día con ella; reza y amanece sellado 'concedido'",
+  "slug": "kairos-vale",
+  "publicar_en": "2026-12-26T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

@@ -1,0 +1,24 @@
+{
+  "ep": "plumas",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "plastilina",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "YO NO TENGO|hambre",
+  "keys": "plumas,mamá,hambre,platos,santi,costal,amén",
+  "portada": "YO NO TENGO|HAMBRE|le cae una pluma",
+  "titulo": "YO NO TENGO hambre, decía mamá… y del cielo le caía una pluma 🪶 #shorts",
+  "descripcion": "En este pueblo, cada vez que una mamá dice 'yo no tengo hambre', le cae del cielo una pluma blanca. Historia de fe, mamá, hijos, familia.",
+  "hashtags": "#shorts #fe #mamá",
+  "formato": "pueblo-fe",
+  "premisa": "cada vez que una mamá dice yo no tengo hambre le cae una pluma; el hijo menor descubre un costal de plumas y le sirve primero a ella",
+  "slug": "kairos-plumas",
+  "publicar_en": "2026-12-26T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

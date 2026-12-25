@@ -1,0 +1,26 @@
+{
+  "ep": "vale2",
+  "canal": "kairos",
+  "motor": "3d",
+  "estilo": "realista",
+  "res_pct": 50,
+  "samples": 6,
+  "serie": "vale",
+  "parte": 2,
+  "hook": "PARTE 2|quién selló el vale",
+  "keys": "vale,abuela,fábrica,turno,mamá,amén",
+  "portada": "PARTE 2|quién selló|el vale",
+  "titulo": "QUIÉN SELLÓ el vale de su hijo… nadie lo esperaba 🥹 PARTE 2 #shorts",
+  "descripcion": "Parte 2. Historia de fe, mamá, abuela, hijo, familia, gratitud.",
+  "hashtags": "#shorts #fe #mamá",
+  "formato": "historia-fe-serie",
+  "premisa": "el turno lo cubrió la abuela de setenta años, que se perdió las cenas de su hija y no deja que ella se pierda las de su nieto",
+  "slug": "kairos-vale2",
+  "publicar_en": "2026-12-27T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

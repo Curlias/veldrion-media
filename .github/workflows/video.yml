@@ -51,7 +51,7 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq jq xvfb libegl1 libgl1-mesa-dri libxi6 libxkbcommon0 libsm6 fonts-dejavu-core > /dev/null
           pip install -q numpy pillow
-          mkdir -p fonts && curl -sL -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+          mkdir -p fonts && curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
       - if: matrix.seg != 'todo'
         uses: actions/cache@v4
         with: {path: ~/blender, key: blender-5.2.3}
@@ -85,7 +85,7 @@ jobs:
         with: {pattern: "cuadros-*", merge-multiple: true, path: "build/${{ needs.voz.outputs.ep }}/"}
       - run: |
           sudo apt-get install -y -qq ffmpeg jq > /dev/null && pip install -q numpy pillow
-          mkdir -p fonts && curl -sL -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+          mkdir -p fonts && curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
       - name: montar
         working-directory: motor
         run: |

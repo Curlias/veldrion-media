@@ -1,0 +1,24 @@
+{
+  "ep": "control",
+  "canal": "pausplay",
+  "motor": "3d",
+  "estilo": "toon",
+  "res_pct": 50,
+  "samples": 6,
+  "hook": "SI ESCONDES|el control",
+  "keys": "control,tele,toño,volumen,pausa,abuela,novela",
+  "portada": "SI ESCONDES|EL CONTROL|tu mano se vuelve uno",
+  "titulo": "SI ESCONDES el control de la tele, tu mano se vuelve uno 📺 #shorts",
+  "descripcion": "En este pueblo, si escondes el control de la tele, tu mano se convierte en uno. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si escondes el control de la tele tu mano se vuelve control; la sobrina le sube el volumen y la abuela le pone pausa para ver su novela",
+  "slug": "pausplay-control",
+  "publicar_en": "2026-12-26T21:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

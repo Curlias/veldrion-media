@@ -1,4 +1,3 @@
-run: https://github.com/Curlias/veldrion-media/actions/runs/51585429812
 {
   "ep": "almohada",
   "canal": "pausplay",
@@ -11,15 +10,15 @@ run: https://github.com/Curlias/veldrion-media/actions/runs/51585429812
   "portada": "SI TE HACES|EL DORMIDO|te vuelves almohada",
   "titulo": "SI TE HACES el dormido para no lavar trastes, te vuelves almohada 😴 #shorts",
   "descripcion": "En este pueblo, si te haces el dormido para no lavar los trastes, te vuelves almohada. Historia animada original de PausPlay.",
-  "hashtags": "#shorts #humor #navidad",
+  "hashtags": "#shorts #humor #familia",
   "formato": "pueblo-regla",
   "premisa": "si te haces el dormido para no lavar los trastes te vuelves almohada; la abuela, que sí estaba cansada, no",
   "slug": "pausplay-almohada",
-  "publicar_en": "2026-12-25T12:00:00-06:00",
+  "publicar_en": "2026-12-26T12:00:00-06:00",
   "redes": [
     "youtube",
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 2
 }

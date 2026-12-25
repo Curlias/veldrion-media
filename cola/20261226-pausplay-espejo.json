@@ -1,0 +1,25 @@
+{
+  "ep": "espejo",
+  "canal": "pausplay",
+  "motor": "2d",
+  "musica": "terror",
+  "sting": "0+2.3,3+4.5,4+2.8,5+1.5",
+  "serie": "espejo",
+  "parte": 1,
+  "hook": "MI REFLEJO|se movía tarde",
+  "keys": "espejo,reflejo,dani,video,3am,hermanita",
+  "portada": "MI REFLEJO|se movía|un segundo tarde",
+  "titulo": "MI REFLEJO se movía un segundo después que yo… PARTE 1 😨 #shorts",
+  "descripcion": "Parte 1. Historia corta de suspenso animada. Ficción original de PausPlay.",
+  "hashtags": "#shorts #terror #historiasdeterror",
+  "formato": "terror-2d-serie",
+  "premisa": "el reflejo de un niño bromista se mueve con retraso; en el video nocturno sigue en el espejo sin él y señala el cuarto de su hermana",
+  "slug": "pausplay-espejo",
+  "publicar_en": "2026-12-26T18:00:00-06:00",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
