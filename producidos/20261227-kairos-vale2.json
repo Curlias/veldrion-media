@@ -22,5 +22,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d1acea4eb9472977ca4529f1a024096958ea4ff0/videos/kairos/kairos-vale2.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d1acea4eb9472977ca4529f1a024096958ea4ff0/videos/kairos/kairos-vale2.png",
+  "duracion": 37.570000,
+  "producido": "2026-12-25T13:06:26Z",
+  "run": "51785086600"
 }
