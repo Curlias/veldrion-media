@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@db1d992504ea192a3f59525d25433cad30ce6c53/videos/kairos/kairos-plumas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@db1d992504ea192a3f59525d25433cad30ce6c53/videos/kairos/kairos-plumas.png",
+  "duracion": 43.583991,
+  "producido": "2026-12-25T12:55:23Z",
+  "run": "51785061280"
 }
