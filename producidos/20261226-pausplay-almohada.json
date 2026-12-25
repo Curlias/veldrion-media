@@ -20,5 +20,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 2
+  "intento": 2,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@3731c9307f040cffa8c0e484ec00c85bf7bd6578/videos/pausplay/pausplay-almohada.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@3731c9307f040cffa8c0e484ec00c85bf7bd6578/videos/pausplay/pausplay-almohada.png",
+  "duracion": 27.910000,
+  "producido": "2026-12-25T12:50:05Z",
+  "run": "51785070588"
 }
