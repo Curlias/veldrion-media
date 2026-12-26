@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@3abb3eff21dc420553fd6970c736e79781585c52/videos/pausplay/pausplay-inocente.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@3abb3eff21dc420553fd6970c736e79781585c52/videos/pausplay/pausplay-inocente.png",
+  "duracion": 32.042993,
+  "producido": "2026-12-26T12:21:32Z",
+  "run": "51946415443"
 }
