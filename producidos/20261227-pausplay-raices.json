@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@61484ae4da29128a6597e6aa19e95287ec43e58b/videos/pausplay/pausplay-raices.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@61484ae4da29128a6597e6aa19e95287ec43e58b/videos/pausplay/pausplay-raices.png",
+  "duracion": 31.579002,
+  "producido": "2026-12-26T12:23:43Z",
+  "run": "51946420047"
 }
