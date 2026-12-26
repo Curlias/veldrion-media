@@ -1,0 +1,22 @@
+{
+  "ep": "puerta",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "5 AÑOS|y la puerta no abría",
+  "keys": "puerta,perdón,hijo,rosa,ramiro,bebé,señor",
+  "portada": "5 AÑOS|sin hablarle|a su hijo",
+  "titulo": "5 AÑOS sin hablarle a su hijo… y la puerta no se quiso abrir 🚪 #shorts",
+  "descripcion": "En este pueblo, la puerta solo se abre si por dentro ya perdonaste. Historia de fe, mamá, hijo y perdón. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "pueblo-fe",
+  "premisa": "la puerta solo se abre por dentro si ya perdonaste; mamá orgullosa no puede abrirle a su hijo que vuelve con una bebé hasta que ella pide perdón",
+  "publicar_en": "2026-12-27T21:00:00-06:00",
+  "slug": "kairos-puerta",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

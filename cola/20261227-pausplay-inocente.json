@@ -1,0 +1,22 @@
+{
+  "ep": "inocente",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "MI PRIMO|me hizo inocente",
+  "keys": "inocente,28,diciembre,memo,bici,consola,nota,palomita",
+  "portada": "MI PRIMO|cayó en su propia|inocentada",
+  "titulo": "MI PRIMO me hace una inocentada cada 28… este año se la regresé 🕊️ #shorts",
+  "descripcion": "Día de los Inocentes: la revancha del primo. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #diadelosinocentes",
+  "formato": "historia-temporada-palitos",
+  "premisa": "primo bromista que nunca devuelve nada pide prestada la consola el 28 de diciembre; la caja trae una nota de inocente palomita y el narrador recupera su bici",
+  "publicar_en": "2026-12-27T21:00:00-06:00",
+  "slug": "pausplay-inocente",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

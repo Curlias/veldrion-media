@@ -43,7 +43,7 @@ async def one(t, out):
             out.write_bytes(a); return w
         except Exception as e: print("reintento",k,type(e).__name__); await asyncio.sleep(6)
     sys.exit("sin voz")
-FR=json.load(open(R/f"{ep}.json")); USE_EL=eleven_ok(sum(len(t) for t in FR)); print("voz:", "elevenlabs" if USE_EL else "edge-tts")
+FR=[x["texto"] if isinstance(x,dict) else x for x in json.load(open(R/f"{ep}.json"))]; USE_EL=eleven_ok(sum(len(t) for t in FR)); print("voz:", "elevenlabs" if USE_EL else "edge-tts")
 T=[]
 for i,t in enumerate(FR):
     mp3=W/f"v{i:02d}.mp3"; w=asyncio.run(one(t,mp3)); s0=max(0,w[0][1]-.05); n=math.ceil((w[-1][2]-s0+.22)*30); d=n/30

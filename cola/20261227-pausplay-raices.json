@@ -1,0 +1,22 @@
+{
+  "ep": "raices",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "MI TÍA|echó raíces",
+  "keys": "raíces,tía,chayo,puerta,pepe,tamal,arbolito",
+  "portada": "MI TÍA|dijo «ya me voy»|y echó raíces",
+  "titulo": "MI TÍA dijo «ya me voy»… y le salieron raíces 🌳 #shorts",
+  "descripcion": "En este pueblo, si dices «ya me voy» y no te vas, echas raíz. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si dices ya me voy y no te vas echas raíz; la tía que nunca se va temprano y el tío que agarra un tamal terminan como el arbolito de la abuela",
+  "publicar_en": "2026-12-27T12:00:00-06:00",
+  "slug": "pausplay-raices",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
