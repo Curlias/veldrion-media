@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@c60190715e7ebe48a12fcbc4ec2851a0d82e5ba1/videos/kairos/kairos-puerta.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@c60190715e7ebe48a12fcbc4ec2851a0d82e5ba1/videos/kairos/kairos-puerta.png",
+  "duracion": 45.580000,
+  "producido": "2026-12-26T12:38:52Z",
+  "run": "51946410602"
 }
