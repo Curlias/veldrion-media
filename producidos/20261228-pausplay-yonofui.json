@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d7501908d7f2cba478ac935653bc07297ec90ecd/videos/pausplay/pausplay-yonofui.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d7501908d7f2cba478ac935653bc07297ec90ecd/videos/pausplay/pausplay-yonofui.png",
+  "duracion": 28.666016,
+  "producido": "2026-12-27T12:28:13Z",
+  "run": "52107897193"
 }
