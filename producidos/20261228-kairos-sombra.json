@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@5c868ef3ec739c98903e5a8b751f325c76e10ce8/videos/kairos/kairos-sombra.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@5c868ef3ec739c98903e5a8b751f325c76e10ce8/videos/kairos/kairos-sombra.png",
+  "duracion": 44.813991,
+  "producido": "2026-12-27T12:34:32Z",
+  "run": "52107883077"
 }
