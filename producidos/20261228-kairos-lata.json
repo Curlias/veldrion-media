@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@36c3134ddc7f81a6066b646ddb4683a12b2d63fb/videos/kairos/kairos-lata.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@36c3134ddc7f81a6066b646ddb4683a12b2d63fb/videos/kairos/kairos-lata.png",
+  "duracion": 41.900000,
+  "producido": "2026-12-27T12:30:55Z",
+  "run": "52107878173"
 }
