@@ -1,0 +1,22 @@
+{
+  "ep": "lata",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "LA LATA|de galletas de mamá",
+  "keys": "lata,galletas,recibos,rocío,juanito,dibujos,nota",
+  "portada": "LA LATA|de galletas|nunca tenía galletas",
+  "titulo": "LA LATA de galletas de mamá escondía otra cosa… 🥺 #shorts",
+  "descripcion": "Una mamá esconde sus deudas en la lata de galletas y una noche le pide fuerzas a Dios. Historia de fe, mamá e hijo. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #mamá",
+  "formato": "historia-fe",
+  "premisa": "mamá esconde los recibos que no puede pagar en la lata de galletas y reza que ya no puede sola; su hijo los cambió por sus dibujos y una nota para cargarlos entre los dos",
+  "publicar_en": "2026-12-28T21:00:00-06:00",
+  "slug": "kairos-lata",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

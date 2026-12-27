@@ -1,0 +1,22 @@
+{
+  "ep": "piso13",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "PISO 13|en un edificio de 12",
+  "keys": "elevador,piso,trece,señora,vela,mamá,clausurado",
+  "portada": "PISO 13|en un edificio|de 12 pisos",
+  "titulo": "EL ELEVADOR se detuvo en el piso 13… y mi edificio solo tiene 12 😨 #shorts",
+  "descripcion": "Historia corta de suspenso, animada y original de PausPlay. ¿Tú te bajas?",
+  "hashtags": "#shorts #terror #historias",
+  "formato": "terror-2d",
+  "premisa": "niño que no hace caso y usa el elevador de noche; para en un piso 13 inexistente, sube una señora con vela que dice que su mamá la espera, y el elevador estaba clausurado desde hace un año",
+  "publicar_en": "2026-12-28T21:00:00-06:00",
+  "slug": "pausplay-piso13",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

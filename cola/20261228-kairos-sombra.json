@@ -1,0 +1,22 @@
+{
+  "ep": "sombra",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "SU SOMBRA|se quedó despierta",
+  "keys": "sombra,lupe,tomás,toño,cuidar,noche,bendice",
+  "portada": "SU SOMBRA|lo cuidó|mientras ella dormía",
+  "titulo": "SU SOMBRA se quedó despierta cuidando a su esposo 🙏 #shorts",
+  "descripcion": "En este pueblo, quien cuida con amor a un enfermo tiene una sombra que vela con él. Historia de fe, familia y cuidado. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "pueblo-fe",
+  "premisa": "quien cuida con amor a un enfermo tiene una sombra que vela con él; esposa terca que no acepta relevo, su sombra se cansa y aparece la del hijo que manejó seis horas",
+  "publicar_en": "2026-12-28T18:00:00-06:00",
+  "slug": "kairos-sombra",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

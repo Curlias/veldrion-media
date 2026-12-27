@@ -1,0 +1,22 @@
+{
+  "ep": "recalentado",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "6 DÍAS|de recalentado",
+  "keys": "recalentado,pierna,pizza,mamá,tóper,refri,tamal",
+  "portada": "6 DÍAS|de recalentado|y pedí pizza",
+  "titulo": "SEIS DÍAS de recalentado… así que pedí pizza a escondidas 🍕 #shorts",
+  "descripcion": "Humor de familia mexicana: la pierna de Navidad que nunca se acaba y una mamá que no tira nada. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #mexico",
+  "formato": "humor-familia-temporada",
+  "premisa": "mamá que nunca tira comida hace pierna para veinte; el hijo pide pizza a escondidas, ella la guarda para el recalentado y a medianoche él la cacha comiéndosela",
+  "publicar_en": "2026-12-28T18:00:00-06:00",
+  "slug": "pausplay-recalentado",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

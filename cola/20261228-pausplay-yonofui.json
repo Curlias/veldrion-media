@@ -1,0 +1,22 @@
+{
+  "ep": "yonofui",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "YO NO FUI|y le salió nariz de payaso",
+  "keys": "nariz,payaso,florero,perro,abuela,buñuelos,mentira",
+  "portada": "DIJO|«YO NO FUI»|y le salió nariz",
+  "titulo": "DIJO «YO NO FUI»… y le salió nariz de payaso 🤡 #shorts",
+  "descripcion": "En este pueblo, si dices «yo no fui» y sí fuiste, te sale nariz de payaso. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si mientes diciendo yo no fui te sale nariz de payaso; el niño que nunca acepta culpas rompe el florero, culpa al perro, confiesa y la nariz se le pega al papá que se comió los buñuelos",
+  "publicar_en": "2026-12-28T12:00:00-06:00",
+  "slug": "pausplay-yonofui",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
