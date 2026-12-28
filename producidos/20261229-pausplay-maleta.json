@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@1263afa276057b9768d2e3bfbb19ec4209198ff7/videos/pausplay/pausplay-maleta.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@1263afa276057b9768d2e3bfbb19ec4209198ff7/videos/pausplay/pausplay-maleta.png",
+  "duracion": 38.847007,
+  "producido": "2026-12-28T12:33:18Z",
+  "run": "52294398285"
 }
