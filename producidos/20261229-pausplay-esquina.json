@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f3b712a7cde1dd6254d2a65c8618ddb4a1727172/videos/pausplay/pausplay-esquina.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f3b712a7cde1dd6254d2a65c8618ddb4a1727172/videos/pausplay/pausplay-esquina.png",
+  "duracion": 34.700000,
+  "producido": "2026-12-28T12:37:40Z",
+  "run": "52294388611"
 }
