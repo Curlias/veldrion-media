@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@261d41d44e2f870f2c2c673e2b334e182b0366b1/videos/kairos/kairos-cancion.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@261d41d44e2f870f2c2c673e2b334e182b0366b1/videos/kairos/kairos-cancion.png",
+  "duracion": 44.745011,
+  "producido": "2026-12-28T12:34:29Z",
+  "run": "52294362386"
 }
