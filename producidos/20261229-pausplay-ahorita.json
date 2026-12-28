@@ -18,5 +18,11 @@
     "facebook",
     "tiktok"
   ],
-  "intento": 1
+  "intento": 1,
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f60832a2a66f6d6aa574d71f79a6530abc21e6c2/videos/pausplay/pausplay-ahorita.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f60832a2a66f6d6aa574d71f79a6530abc21e6c2/videos/pausplay/pausplay-ahorita.png",
+  "duracion": 30.279002,
+  "producido": "2026-12-28T12:29:32Z",
+  "run": "52294379950"
 }
