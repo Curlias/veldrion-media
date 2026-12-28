@@ -1,0 +1,22 @@
+{
+  "ep": "etiquetas",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "CADA GRITO|se le pegaba en la espalda",
+  "keys": "etiquetas,palabras,hijo,mamá,regañar,perdón,orgullosa,amén",
+  "portada": "CADA GRITO|se le pegaba|a su hijo",
+  "titulo": "CADA GRITO se le pegaba en la espalda a su hijo 🥺 #shorts",
+  "descripcion": "En este pueblo, lo que le dices a tus hijos se les queda pegado. Historia de fe y familia. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "pueblo-fe",
+  "premisa": "lo que le dices a tus hijos se les pega en la espalda como etiqueta; mamá cansada que regaña a su hijo hasta encorvarlo, reza, le pide perdón, las etiquetas caen y él le pega una que dice la mejor mamá",
+  "publicar_en": "2026-12-29T21:00:00-06:00",
+  "slug": "kairos-etiquetas",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

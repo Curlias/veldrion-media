@@ -1,0 +1,22 @@
+{
+  "ep": "maleta",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "MI ABUELA|30 años corriendo con la maleta",
+  "keys": "maleta,abuela,año nuevo,playa,boletos,camión,nietos,japón",
+  "portada": "30 AÑOS|con la maleta|y por fin viajó",
+  "titulo": "MI ABUELA corrió 30 años con la maleta… y este año sí viajó 🧳 #shorts",
+  "descripcion": "Cada Año Nuevo mi abuela corre con su maleta vacía… este año pasó algo. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #añonuevo #abuela",
+  "formato": "temporada-familia",
+  "premisa": "abuela que nunca ha salido del pueblo corre cada Año Nuevo con la maleta; se le rompe la rueda, la maleta pesa porque los nietos guardaron boletos a la playa y ella ve el mar por primera vez",
+  "publicar_en": "2026-12-29T18:00:00-06:00",
+  "slug": "pausplay-maleta",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

@@ -1,0 +1,22 @@
+{
+  "ep": "ahorita",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "SI DICES|«ahorita» te encoges",
+  "keys": "ahorita,encoge,frijol,videojuego,control,hermanita,papá,trastes",
+  "portada": "DIJO|«AHORITA»|y se encogió",
+  "titulo": "SI DICES «ahorita» y no vas, te encoges 🫘 #shorts",
+  "descripcion": "En este pueblo, si dices «ahorita» y no vas, te encoges. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si dices ahorita y no vas te encoges; niño que nunca suelta el videojuego queda del tamaño de un frijol, su hermanita lo mete a la casa de muñecas y en el plato encuentra a su papá que dijo ahorita lavo los trastes",
+  "publicar_en": "2026-12-29T12:00:00-06:00",
+  "slug": "pausplay-ahorita",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}

@@ -1,0 +1,22 @@
+{
+  "ep": "esquina",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "hook": "MI PERRO|le ladraba a la esquina",
+  "keys": "perro,esquina,cuarto,video,3 am,sonámbula,grabar,terror",
+  "portada": "MI PERRO|le ladraba|a la esquina",
+  "titulo": "MI PERRO le ladraba a la esquina… así que lo grabé 😨 #shorts",
+  "descripcion": "Mi perro le ladraba cada noche a la esquina de mi cuarto. Historia de terror animada y original de PausPlay.",
+  "hashtags": "#shorts #terror #miedo",
+  "formato": "terror-2d",
+  "premisa": "perro que ladra cada noche a la esquina del cuarto; la niña graba y la que está parada en la esquina es ella sonámbula; al final el perro mira la pared y la que ladra es ella",
+  "publicar_en": "2026-12-29T21:00:00-06:00",
+  "slug": "pausplay-esquina",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1
+}
