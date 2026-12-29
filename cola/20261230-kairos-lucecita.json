@@ -1,0 +1,22 @@
+{
+  "ep": "lucecita",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "SALIÓ SIN|la bendición de su mamá",
+  "keys": "bendición,mamá,hijo,adolescente,lucecita,fe,amén,camino",
+  "portada": "SALIÓ SIN|LA BENDICIÓN|de su mamá",
+  "titulo": "SALIÓ SIN la bendición de su mamá… y su lucecita se apagó ✨ #shorts",
+  "descripcion": "En este pueblo, cuando una mamá bendice a su hijo, una lucecita lo acompaña. Historia de fe y familia. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #bendicion",
+  "formato": "pueblo-fe",
+  "premisa": "cuando una mamá bendice a su hijo una lucecita lo acompaña; adolescente que se apena sale sin la bendición, se queda solo en la calle oscura y las lucecitas que su mamá le manda persignándolo desde la puerta le marcan el camino de regreso",
+  "publicar_en": "2026-12-30T21:00:00-06:00",
+  "slug": "kairos-lucecita"
+}

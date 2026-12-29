@@ -1,0 +1,22 @@
+{
+  "ep": "chicle",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "SANTA ANNA|le regaló al mundo el chicle",
+  "keys": "chicle,santa anna,historia,méxico,mayas,goma de mascar,nueva york",
+  "portada": "EL CHICLE|ES MEXICANO|y Santa Anna no ganó",
+  "titulo": "EL CHICLE es mexicano… y Santa Anna no se hizo rico 🍬 #shorts",
+  "descripcion": "Cómo la resina que se masca desde los mayas llegó a Nueva York con Santa Anna y terminó como goma de mascar. Historia de México animada de PausPlay.",
+  "hashtags": "#shorts #historia #mexico",
+  "formato": "historia-mexico-2d",
+  "premisa": "Santa Anna exiliado en Nueva York quiere vender chicle como hule para volver al poder; no sirve y su socio inventor lo vende como goma de mascar",
+  "publicar_en": "2026-12-30T21:00:00-06:00",
+  "slug": "pausplay-chicle"
+}

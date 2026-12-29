@@ -1,0 +1,22 @@
+{
+  "ep": "banca",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "SALÍA A TRABAJAR|pero estaba en la iglesia",
+  "keys": "mamá,trabajo,despido,iglesia,banca,hijos,oración,fe",
+  "portada": "SALÍA «A TRABAJAR»|pero llevaba un mes|en la iglesia",
+  "titulo": "SALÍA «A TRABAJAR»… pero llevaba un mes sentada en la iglesia 🙏 #shorts",
+  "descripcion": "Carmen perdió su trabajo y no quiso preocupar a sus hijos. Historia de fe y familia. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "historia-fe",
+  "premisa": "mamá que perdió el trabajo finge ir a trabajar y pasa cada mañana rezando en la banca de la iglesia; su hijo la espera con dos cafés y en la última banca están sus hermanos, que llevaban un mes rezando con ella",
+  "publicar_en": "2026-12-30T18:00:00-06:00",
+  "slug": "kairos-banca"
+}

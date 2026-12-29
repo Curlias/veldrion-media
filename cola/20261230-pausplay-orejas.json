@@ -1,0 +1,22 @@
+{
+  "ep": "orejas",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "NO OYÓ|a su mamá y le salieron orejas",
+  "keys": "orejas,burro,audífonos,volumen,mamá,perro,escuchar",
+  "portada": "NO OYÓ|A SU MAMÁ|y le salieron orejas",
+  "titulo": "NO OYÓ a su mamá… ¡y le salieron orejas de burro! 🫏 #shorts",
+  "descripcion": "En este pueblo, si no oyes a tu mamá, te crecen orejas. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si no oyes a tu mamá te crecen orejas de burro; adolescente que nunca se quita los audífonos, las orejas chocan con el techo, oye a su mamá decir ya ni me escucha, corre con ella y los audífonos le caen al perro",
+  "publicar_en": "2026-12-30T12:00:00-06:00",
+  "slug": "pausplay-orejas"
+}
