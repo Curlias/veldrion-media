@@ -18,5 +18,11 @@
   "formato": "historia-mexico-2d",
   "premisa": "Santa Anna exiliado en Nueva York quiere vender chicle como hule para volver al poder; no sirve y su socio inventor lo vende como goma de mascar",
   "publicar_en": "2026-12-30T21:00:00-06:00",
-  "slug": "pausplay-chicle"
+  "slug": "pausplay-chicle",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@16817add3acd4f74f7bde3299087297507f48a32/videos/pausplay/pausplay-chicle.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@16817add3acd4f74f7bde3299087297507f48a32/videos/pausplay/pausplay-chicle.png",
+  "duracion": 42.050998,
+  "producido": "2026-12-29T12:27:51Z",
+  "run": "52519307036"
 }
