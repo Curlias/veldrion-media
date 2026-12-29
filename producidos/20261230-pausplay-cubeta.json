@@ -18,5 +18,11 @@
   "formato": "humor-familia-temporada",
   "premisa": "papá celoso tira la cubeta de agua de Año Nuevo y empapa al novio de su hija, que se hinca con un anillo; corre por otra cubeta y su esposa se la vacía a él; la hija dice que sí",
   "publicar_en": "2026-12-30T18:00:00-06:00",
-  "slug": "pausplay-cubeta"
+  "slug": "pausplay-cubeta",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@846493a3bd0f2ab642b4a044dd0c195521036ffa/videos/pausplay/pausplay-cubeta.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@846493a3bd0f2ab642b4a044dd0c195521036ffa/videos/pausplay/pausplay-cubeta.png",
+  "duracion": 35.166667,
+  "producido": "2026-12-29T12:26:03Z",
+  "run": "52519315500"
 }
