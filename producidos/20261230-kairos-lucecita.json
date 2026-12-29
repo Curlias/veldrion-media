@@ -18,5 +18,11 @@
   "formato": "pueblo-fe",
   "premisa": "cuando una mamá bendice a su hijo una lucecita lo acompaña; adolescente que se apena sale sin la bendición, se queda solo en la calle oscura y las lucecitas que su mamá le manda persignándolo desde la puerta le marcan el camino de regreso",
   "publicar_en": "2026-12-30T21:00:00-06:00",
-  "slug": "kairos-lucecita"
+  "slug": "kairos-lucecita",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@694a68fe3a603d90bcd0a473625e2ccb110ccd63/videos/kairos/kairos-lucecita.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@694a68fe3a603d90bcd0a473625e2ccb110ccd63/videos/kairos/kairos-lucecita.png",
+  "duracion": 42.469002,
+  "producido": "2026-12-29T12:32:28Z",
+  "run": "52519298810"
 }
