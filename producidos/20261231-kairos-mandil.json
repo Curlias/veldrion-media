@@ -18,5 +18,11 @@
   "formato": "historia-fe",
   "premisa": "suegra que nunca aceptó a su nuera la oye rezar porque no tuvo mamá; le amarra el mandil de su propia madre y a las doce le da la primera uva a ella",
   "publicar_en": "2026-12-31T18:00:00-06:00",
-  "slug": "kairos-mandil"
+  "slug": "kairos-mandil",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@2e0014274d3b27aa24b1a0567f41c2c55fa308db/videos/kairos/kairos-mandil.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@2e0014274d3b27aa24b1a0567f41c2c55fa308db/videos/kairos/kairos-mandil.png",
+  "duracion": 44.768005,
+  "producido": "2026-12-30T12:34:48Z",
+  "run": "52749254539"
 }
