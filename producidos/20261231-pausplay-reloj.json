@@ -18,5 +18,11 @@
   "formato": "humor-familia-temporada",
   "premisa": "abuelo terco celebra Año Nuevo siete minutos antes por su reloj de pared; la familia se ríe, él cuenta desde la azotea, los vecinos lo siguen y la colonia se abraza antes; el primo burlón se queda solo con el perro",
   "publicar_en": "2026-12-31T18:00:00-06:00",
-  "slug": "pausplay-reloj"
+  "slug": "pausplay-reloj",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f2eb78bcd7fa6cccf9f02cfbb41c9e12c3475b92/videos/pausplay/pausplay-reloj.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@f2eb78bcd7fa6cccf9f02cfbb41c9e12c3475b92/videos/pausplay/pausplay-reloj.png",
+  "duracion": 37.477007,
+  "producido": "2026-12-30T12:30:36Z",
+  "run": "52749279040"
 }
