@@ -18,5 +18,11 @@
   "formato": "pueblo-regla",
   "premisa": "si dices no traigo cambio y sí traes te salen monedas; tío que nunca coopera para la cena queda hundido en monedas, la abuela llega con el cochinito, él invita y la abuela cobra con intereses",
   "publicar_en": "2026-12-31T12:00:00-06:00",
-  "slug": "pausplay-cambio"
+  "slug": "pausplay-cambio",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@fd257ab777558c26ce3b581b42138d139dd0cbb5/videos/pausplay/pausplay-cambio.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@fd257ab777558c26ce3b581b42138d139dd0cbb5/videos/pausplay/pausplay-cambio.png",
+  "duracion": 30.510998,
+  "producido": "2026-12-30T12:29:58Z",
+  "run": "52749266600"
 }
