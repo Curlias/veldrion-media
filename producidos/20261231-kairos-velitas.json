@@ -18,5 +18,11 @@
   "formato": "pueblo-fe",
   "premisa": "cada deseo que pides por otro a las doce se vuelve una velita en tu ventana; mamá pide sus doce uvas por sus hijos y queda un rincón oscuro; sus hijos piden por ella, la casa se llena de velitas y la última la prende el nieto bebé",
   "publicar_en": "2026-12-31T21:00:00-06:00",
-  "slug": "kairos-velitas"
+  "slug": "kairos-velitas",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d1d4f8e937711f671d666cd8bb44e6bd5af51a34/videos/kairos/kairos-velitas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@d1d4f8e937711f671d666cd8bb44e6bd5af51a34/videos/kairos/kairos-velitas.png",
+  "duracion": 48.738005,
+  "producido": "2026-12-30T12:32:13Z",
+  "run": "52749260644"
 }
