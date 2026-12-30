@@ -1,0 +1,22 @@
+{
+  "ep": "velitas",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "DOCE DESEOS|y ninguno era para ella",
+  "keys": "mamá,deseos,uvas,velitas,hijos,nieto,año nuevo,amén",
+  "portada": "DOCE DESEOS|y ninguno|era para ella",
+  "titulo": "DOCE DESEOS pidió esta mamá… y ninguno era para ella 🕯️ #shorts",
+  "descripcion": "En este pueblo, cada deseo que pides por otro a las doce se vuelve una velita en tu ventana. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #añonuevo",
+  "formato": "pueblo-fe",
+  "premisa": "cada deseo que pides por otro a las doce se vuelve una velita en tu ventana; mamá pide sus doce uvas por sus hijos y queda un rincón oscuro; sus hijos piden por ella, la casa se llena de velitas y la última la prende el nieto bebé",
+  "publicar_en": "2026-12-31T21:00:00-06:00",
+  "slug": "kairos-velitas"
+}

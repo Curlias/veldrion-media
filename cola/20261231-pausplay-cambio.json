@@ -1,0 +1,22 @@
+{
+  "ep": "cambio",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "NO TRAIGO|cambio, dijo mi tío",
+  "keys": "monedas,cambio,tío,cena,cooperar,abuela,cochinito",
+  "portada": "NO TRAIGO|CAMBIO|y le llovieron monedas",
+  "titulo": "NO TRAIGO cambio, dijo mi tío… y le llovieron monedas 🪙 #shorts",
+  "descripcion": "En este pueblo, si dices que no traes y sí traes, te salen monedas. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si dices no traigo cambio y sí traes te salen monedas; tío que nunca coopera para la cena queda hundido en monedas, la abuela llega con el cochinito, él invita y la abuela cobra con intereses",
+  "publicar_en": "2026-12-31T12:00:00-06:00",
+  "slug": "pausplay-cambio"
+}

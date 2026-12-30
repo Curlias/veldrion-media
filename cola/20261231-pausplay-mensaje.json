@@ -1,0 +1,22 @@
+{
+  "ep": "mensaje",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "MI NÚMERO|me mandó un mensaje a las 12",
+  "keys": "mensaje,celular,número,ventana,chamarra,abuela,año nuevo,terror",
+  "portada": "MI PROPIO|NÚMERO|me escribió a las 12",
+  "titulo": "MI NÚMERO me mandó un mensaje a las 12… 😨 #shorts",
+  "descripcion": "A las doce en punto me llegó un mensaje de mi propio número. Historia de terror animada original de PausPlay.",
+  "hashtags": "#shorts #terror #añonuevo",
+  "formato": "terror-2d",
+  "premisa": "adolescente pegado al celular recibe a las 12 mensajes de su propio número con una foto de su casa y alguien con su chamarra en la calle; le dice que su abuela está sola, baja a abrazarla y el último mensaje dice gracias",
+  "publicar_en": "2026-12-31T21:00:00-06:00",
+  "slug": "pausplay-mensaje"
+}

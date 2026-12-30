@@ -1,0 +1,22 @@
+{
+  "ep": "reloj",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "MI ABUELO|gritó feliz año 7 minutos antes",
+  "keys": "abuelo,reloj,año nuevo,uvas,azotea,vecinos,primo,perro",
+  "portada": "MI ABUELO|SE ADELANTÓ|7 minutos al Año Nuevo",
+  "titulo": "MI ABUELO gritó «feliz año» siete minutos antes ⏰ #shorts",
+  "descripcion": "Mi abuelo nunca acepta que se equivoca, y menos con el reloj de su papá. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #añonuevo #familia",
+  "formato": "humor-familia-temporada",
+  "premisa": "abuelo terco celebra Año Nuevo siete minutos antes por su reloj de pared; la familia se ríe, él cuenta desde la azotea, los vecinos lo siguen y la colonia se abraza antes; el primo burlón se queda solo con el perro",
+  "publicar_en": "2026-12-31T18:00:00-06:00",
+  "slug": "pausplay-reloj"
+}
