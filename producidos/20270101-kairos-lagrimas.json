@@ -18,5 +18,11 @@
   "formato": "pueblo-fe",
   "premisa": "las lágrimas que una mamá llora a escondidas suben al cielo; mamá que nunca llora frente a nadie, su hijo se va por la sequía de su milpa y una nube de lluvia salada se para solo sobre ella; él suelta la maleta y la abraza bajo la lluvia",
   "publicar_en": "2027-01-01T21:00:00-06:00",
-  "slug": "kairos-lagrimas"
+  "slug": "kairos-lagrimas",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@4aeb9c767e213871ddd1e985fafe30bc1747c310/videos/kairos/kairos-lagrimas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@4aeb9c767e213871ddd1e985fafe30bc1747c310/videos/kairos/kairos-lagrimas.png",
+  "duracion": 38.300000,
+  "producido": "2026-12-31T12:26:02Z",
+  "run": "52963427886"
 }
