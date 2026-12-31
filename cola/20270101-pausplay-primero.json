@@ -1,0 +1,22 @@
+{
+  "ep": "primero",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "NO SE LEVANTÓ|en todo el 1 de enero",
+  "keys": "papá,mamá,primero de enero,trastes,playa,familia,regla,flojo",
+  "portada": "NO SE LEVANTÓ|EN AÑO NUEVO|y mi mamá le aplicó su regla",
+  "titulo": "NO SE LEVANTÓ en todo el 1 de enero… y mi mamá le aplicó su propia regla 😂 #shorts",
+  "descripcion": "Lo que haces el primero de enero lo haces todo el año… y mi mamá se lo tomó en serio. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "humor-temporada",
+  "premisa": "papá que nunca ayuda se queda en el sillón el primero de enero porque lo que haces ese día lo haces todo el año; la mamá usa su regla, se lleva a la familia a la playa y él se queda con los trastes; al volver la cocina brilla y él pregunta si lo llevan todo el año",
+  "publicar_en": "2027-01-01T18:00:00-06:00",
+  "slug": "pausplay-primero"
+}

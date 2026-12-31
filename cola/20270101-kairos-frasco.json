@@ -1,0 +1,22 @@
+{
+  "ep": "frasco",
+  "canal": "kairos",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "NADA QUE|agradecer, decía la abuela",
+  "keys": "abuela,frasco,bendiciones,gratitud,hijos,papelitos,año nuevo,amén",
+  "portada": "NADA QUE|AGRADECER|hasta que abrió el frasco",
+  "titulo": "NADA QUE agradecer, decía la abuela… hasta que abrió el frasco 🙏 #shorts",
+  "descripcion": "Doña Inés se quejaba de todo, hasta que un frasco de Año Nuevo se llenó solo. Historia de fe y familia. Ficción original de Kairós by PausPlay.",
+  "hashtags": "#shorts #fe #familia",
+  "formato": "historia-fe",
+  "premisa": "abuela que se queja de todo recibe de su nieto un frasco vacío para poner una bendición al día; amanece lleno de papelitos de agradecimiento escritos por sus hijos durante un año, y ella mete su primer papelito dando gracias a Dios por ellos",
+  "publicar_en": "2027-01-01T18:00:00-06:00",
+  "slug": "kairos-frasco"
+}

@@ -1,0 +1,22 @@
+{
+  "ep": "volcanes",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "SIGUE ECHANDO|humo por una promesa",
+  "keys": "leyenda,Popocatépetl,Iztaccíhuatl,volcanes,México,amor,promesa",
+  "portada": "SIGUE ECHANDO|HUMO|por una promesa",
+  "titulo": "SIGUE ECHANDO humo por una promesa… la leyenda de los volcanes 🌋 #shorts",
+  "descripcion": "Leyenda mexicana del Popocatépetl y el Iztaccíhuatl, contada en animación. Versión original de PausPlay.",
+  "hashtags": "#shorts #leyendas #mexico",
+  "formato": "leyenda-mexico",
+  "premisa": "leyenda del Popocatépetl y el Iztaccíhuatl: guerrero orgulloso que se va sin despedirse, rival celoso que miente sobre su muerte, la princesa se duerme de tristeza y él la vela con una antorcha hasta volverse volcanes",
+  "publicar_en": "2027-01-01T21:00:00-06:00",
+  "slug": "pausplay-volcanes"
+}

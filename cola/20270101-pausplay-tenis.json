@@ -1,0 +1,22 @@
+{
+  "ep": "tenis",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "JURÓ IR|al gym este año",
+  "keys": "tenis,gym,propósito,año nuevo,tío,suegra,recalentado",
+  "portada": "JURÓ IR|AL GYM|y sus tenis lo sacaron",
+  "titulo": "JURÓ IR al gym… y sus tenis lo sacaron a rastras 👟 #shorts",
+  "descripcion": "En este pueblo, si rompes tu propósito de Año Nuevo, tus tenis te obligan. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #añonuevo",
+  "formato": "pueblo-regla",
+  "premisa": "si rompes tu propósito de año nuevo tus tenis te obligan; tío que nunca cumple se echa con el recalentado, los tenis lo arrastran por el pueblo pero no al gym sino a casa de su suegra, que también estaba en su lista, y ella sale en pants a ponerlo a dar vueltas a la plaza",
+  "publicar_en": "2027-01-01T12:00:00-06:00",
+  "slug": "pausplay-tenis"
+}
