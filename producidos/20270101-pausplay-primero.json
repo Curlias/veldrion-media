@@ -18,5 +18,11 @@
   "formato": "humor-temporada",
   "premisa": "papá que nunca ayuda se queda en el sillón el primero de enero porque lo que haces ese día lo haces todo el año; la mamá usa su regla, se lleva a la familia a la playa y él se queda con los trastes; al volver la cocina brilla y él pregunta si lo llevan todo el año",
   "publicar_en": "2027-01-01T18:00:00-06:00",
-  "slug": "pausplay-primero"
+  "slug": "pausplay-primero",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@aa078424ef0028afdc50e1ee3b96dba36bda0d16/videos/pausplay/pausplay-primero.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@aa078424ef0028afdc50e1ee3b96dba36bda0d16/videos/pausplay/pausplay-primero.png",
+  "duracion": 39.682993,
+  "producido": "2026-12-31T12:25:12Z",
+  "run": "52963433753"
 }
