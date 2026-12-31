@@ -18,5 +18,11 @@
   "formato": "leyenda-mexico",
   "premisa": "leyenda del Popocatépetl y el Iztaccíhuatl: guerrero orgulloso que se va sin despedirse, rival celoso que miente sobre su muerte, la princesa se duerme de tristeza y él la vela con una antorcha hasta volverse volcanes",
   "publicar_en": "2027-01-01T21:00:00-06:00",
-  "slug": "pausplay-volcanes"
+  "slug": "pausplay-volcanes",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@12231d4ab9adddade969dc747e7165eb322b3fd4/videos/pausplay/pausplay-volcanes.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@12231d4ab9adddade969dc747e7165eb322b3fd4/videos/pausplay/pausplay-volcanes.png",
+  "duracion": 40.773991,
+  "producido": "2026-12-31T12:31:17Z",
+  "run": "52963445611"
 }
