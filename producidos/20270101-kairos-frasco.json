@@ -18,5 +18,11 @@
   "formato": "historia-fe",
   "premisa": "abuela que se queja de todo recibe de su nieto un frasco vacío para poner una bendición al día; amanece lleno de papelitos de agradecimiento escritos por sus hijos durante un año, y ella mete su primer papelito dando gracias a Dios por ellos",
   "publicar_en": "2027-01-01T18:00:00-06:00",
-  "slug": "kairos-frasco"
+  "slug": "kairos-frasco",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@7dc8eb199e17d6581d521acdd260a928e3b10ae2/videos/kairos/kairos-frasco.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@7dc8eb199e17d6581d521acdd260a928e3b10ae2/videos/kairos/kairos-frasco.png",
+  "duracion": 45.812993,
+  "producido": "2026-12-31T12:26:17Z",
+  "run": "52963422288"
 }
