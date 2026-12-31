@@ -18,5 +18,11 @@
   "formato": "pueblo-regla",
   "premisa": "si rompes tu propósito de año nuevo tus tenis te obligan; tío que nunca cumple se echa con el recalentado, los tenis lo arrastran por el pueblo pero no al gym sino a casa de su suegra, que también estaba en su lista, y ella sale en pants a ponerlo a dar vueltas a la plaza",
   "publicar_en": "2027-01-01T12:00:00-06:00",
-  "slug": "pausplay-tenis"
+  "slug": "pausplay-tenis",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@7e86cf2b2b8c6e612bb4c0f33d6cfbf4def2c4a9/videos/pausplay/pausplay-tenis.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@7e86cf2b2b8c6e612bb4c0f33d6cfbf4def2c4a9/videos/pausplay/pausplay-tenis.png",
+  "duracion": 29.813991,
+  "producido": "2026-12-31T12:25:50Z",
+  "run": "52963439626"
 }
