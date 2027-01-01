@@ -1,0 +1,22 @@
+{
+  "ep": "canicas",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "CADA NOCHE|una canica rueda sola",
+  "keys": "canica,3 am,ático,abuelo,terror,misterio,familia",
+  "portada": "CADA NOCHE|A LAS 3|una canica llega a su puerta",
+  "titulo": "CADA NOCHE a las 3, una canica rueda sola hasta su puerta 🔮 #shorts",
+  "descripcion": "Sofi no cree en fantasmas, pero la canica siempre regresa. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #terror #misterio",
+  "formato": "terror-2d",
+  "premisa": "niña escéptica tira a la basura una canica que cada noche a las 3 rueda hasta su puerta; regresa, la graba subiendo la escalera al ático, encuentra la caja de canicas de su abuelo con una nota juega conmigo mija; rueda la canica y regresan dos, y su mamá dice que así jugaba su abuelo",
+  "publicar_en": "2027-01-02T21:00:00-06:00",
+  "slug": "pausplay-canicas"
+}

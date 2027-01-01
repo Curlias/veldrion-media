@@ -1,0 +1,22 @@
+{
+  "ep": "recibo",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "APAGÓ TODA|la casa por el recibo",
+  "keys": "recibo,luz,papá,reno inflable,agua fría,cuesta de enero,familia",
+  "portada": "APAGÓ TODA|LA CASA|y el culpable era él",
+  "titulo": "APAGÓ TODA la casa por el recibo de luz… y el culpable era él 💡 #shorts",
+  "descripcion": "Don Fidel nunca acepta un error, hasta que llegó el recibo de diciembre. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "humor-familia-temporada",
+  "premisa": "papá que nunca acepta un error recibe un recibo de luz enorme en enero, apaga la tele, quita los foquitos y baña a todos con agua fría; el medidor sigue girando y el cable lleva a su reno inflable gigante prendido desde diciembre; la mamá le pega el recibo al reno y ahora él se baña con agua fría",
+  "publicar_en": "2027-01-02T18:00:00-06:00",
+  "slug": "pausplay-recibo"
+}

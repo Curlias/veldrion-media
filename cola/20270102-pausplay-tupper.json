@@ -1,0 +1,22 @@
+{
+  "ep": "tupper",
+  "canal": "pausplay",
+  "motor": "2d",
+  "estilo": "2d",
+  "redes": [
+    "youtube",
+    "facebook",
+    "tiktok"
+  ],
+  "intento": 1,
+  "hook": "NO DEVOLVIÓ|un tupper",
+  "keys": "tupper,tapa,tía,vecina,suegra,recalentado,año nuevo",
+  "portada": "NO DEVOLVIÓ|UN TUPPER|y la tapa se le pegó",
+  "titulo": "NO DEVOLVIÓ un tupper… y la tapa se le pegó en la cabeza 🥡 #shorts",
+  "descripcion": "En este pueblo, si no devuelves un tupper, su tapa se te pega. Historia animada original de PausPlay.",
+  "hashtags": "#shorts #humor #familia",
+  "formato": "pueblo-regla",
+  "premisa": "si no devuelves un tupper su tapa se te pega en la cabeza; tía que nunca devuelve ninguno esconde cuarenta en el clóset y le sale una torre de tapas; la vecina llega a cobrar con su propia torre porque tenía los de la tía; los intercambian, las tapas vuelan y solo queda una, la de su suegra",
+  "publicar_en": "2027-01-02T12:00:00-06:00",
+  "slug": "pausplay-tupper"
+}
