@@ -18,5 +18,11 @@
   "formato": "pueblo-fe",
   "premisa": "cada noche que una mamá se desvela por un hijo le sale una cana que brilla; mamá que se pinta las canas y su hija se burla; la hija pasa la noche en vela con su bebé con fiebre y le sale su primera cana; le quita el tinte a su mamá y su cabeza se enciende como un cielo de estrellas",
   "publicar_en": "2027-01-02T21:00:00-06:00",
-  "slug": "kairos-canas"
+  "slug": "kairos-canas",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@c9056ec5b7ee6665c0e7f1a1572c07419db19384/videos/kairos/kairos-canas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@c9056ec5b7ee6665c0e7f1a1572c07419db19384/videos/kairos/kairos-canas.png",
+  "duracion": 43.235011,
+  "producido": "2027-01-01T12:31:03Z",
+  "run": "53137737698"
 }
