@@ -18,5 +18,11 @@
   "formato": "humor-familia-temporada",
   "premisa": "papá que nunca acepta un error recibe un recibo de luz enorme en enero, apaga la tele, quita los foquitos y baña a todos con agua fría; el medidor sigue girando y el cable lleva a su reno inflable gigante prendido desde diciembre; la mamá le pega el recibo al reno y ahora él se baña con agua fría",
   "publicar_en": "2027-01-02T18:00:00-06:00",
-  "slug": "pausplay-recibo"
+  "slug": "pausplay-recibo",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@e46fd0e61d45cece82e2866b51a51e4250a8b64b/videos/pausplay/pausplay-recibo.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@e46fd0e61d45cece82e2866b51a51e4250a8b64b/videos/pausplay/pausplay-recibo.png",
+  "duracion": 36.710000,
+  "producido": "2027-01-01T12:27:22Z",
+  "run": "53137751071"
 }
