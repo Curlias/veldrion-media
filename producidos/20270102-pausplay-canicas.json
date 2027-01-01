@@ -18,5 +18,11 @@
   "formato": "terror-2d",
   "premisa": "niña escéptica tira a la basura una canica que cada noche a las 3 rueda hasta su puerta; regresa, la graba subiendo la escalera al ático, encuentra la caja de canicas de su abuelo con una nota juega conmigo mija; rueda la canica y regresan dos, y su mamá dice que así jugaba su abuelo",
   "publicar_en": "2027-01-02T21:00:00-06:00",
-  "slug": "pausplay-canicas"
+  "slug": "pausplay-canicas",
+  "estado": "listo",
+  "video_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@e8e000e617f1b26ce0c3673de4a585255a8ae36f/videos/pausplay/pausplay-canicas.mp4",
+  "portada_url": "https://cdn.jsdelivr.net/gh/Curlias/veldrion-media@e8e000e617f1b26ce0c3673de4a585255a8ae36f/videos/pausplay/pausplay-canicas.png",
+  "duracion": 34.040000,
+  "producido": "2027-01-01T12:31:55Z",
+  "run": "53137746746"
 }
